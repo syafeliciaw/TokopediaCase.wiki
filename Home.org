@@ -1,0 +1,5 @@
+The dataset used contains 4 tables: 
+customer_detail
+order_detail
+payment_detail
+sku_detail
