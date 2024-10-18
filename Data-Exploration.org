@@ -1,5 +1,5 @@
 The dataset used contains 4 tables: 
-customer_detail
-order_detail
-payment_detail
-sku_detail
+[[https://drive.google.com/file/d/1vGkvIBs30dYItfbIplDc2eTJkLKrYaJS/view?usp=sharing][customer_detail]], 
+[[https://drive.google.com/file/d/11Ekay2elqMoD6KpNxnKI9n3PJldRober/view?usp=sharing][order_detail]], 
+[[https://drive.google.com/file/d/1Nl5qVB95tVq2qYizIFQV_nyYySw1WOWl/view?usp=sharing][payment_detail]], 
+[[https://drive.google.com/file/d/11AS-dlvpWdZBzLrw98rDFx0tk3PD1Hjf/view?usp=sharing][sku_detail]]
